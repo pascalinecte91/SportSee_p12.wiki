@@ -8,3 +8,10 @@ node -v
 npm -v
 
 etc...
+
+Clear React 👍🏼 
+oter les commentaire dans le fichier html ( le 1er toujours qui est lu )
+
+dans SRC  ne garder que app.js et index.js
+
+![image](https://user-images.githubusercontent.com/65178813/218773354-b6218931-0a8c-49e6-9dc1-23a97f428697.png)
